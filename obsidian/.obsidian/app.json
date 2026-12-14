@@ -1,9 +1,13 @@
 {
   "promptDelete": false,
-  "attachmentFolderPath": "_media",
+  "attachmentFolderPath": "./assets",
   "newFileLocation": "folder",
-  "newFileFolderPath": "_inbox",
-  "openBehavior": "daily",
+  "newFileFolderPath": "inbox",
   "showInlineTitle": true,
-  "alwaysUpdateLinks": true
+  "alwaysUpdateLinks": true,
+  "userIgnoreFilters": [
+    "agent/",
+    "AGENTS.md",
+    "CLAUDE.md"
+  ]
 }

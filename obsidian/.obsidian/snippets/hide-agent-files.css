@@ -1,0 +1,5 @@
+/* Hide the agent entry files in the file explorer. They stay on disk and in git. */
+.nav-file-title[data-path="AGENTS.md"],
+.nav-file-title[data-path="CLAUDE.md"] {
+  display: none;
+}

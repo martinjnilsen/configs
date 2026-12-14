@@ -1,7 +1,8 @@
 [
-  "_daily",
-  "_inbox",
-  "_media",
-  "_scripts",
-  "_templates"
+  "inbox",
+  "projects",
+  "areas",
+  "resources",
+  "archive",
+  "agent"
 ]

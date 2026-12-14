@@ -3,12 +3,10 @@
   "darkStyle": "minimal-dark-tonal",
   "lightScheme": "minimal-macos-light",
   "darkScheme": "minimal-macos-dark",
-  "editorFont": "",
   "lineHeight": 1.5,
   "lineWidth": 40,
   "lineWidthWide": 50,
   "maxWidth": 88,
-  "textNormal": 16,
   "textSmall": 13,
   "imgGrid": false,
   "imgWidth": "img-default-width",
@@ -30,5 +28,6 @@
   "folding": true,
   "lineNumbers": false,
   "readableLineLength": true,
+  "editorFont": "",
   "devBlockWidth": false
 }

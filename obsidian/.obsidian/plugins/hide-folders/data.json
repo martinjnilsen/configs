@@ -5,8 +5,6 @@
   "hideBottomStatusBarIndicatorText": true,
   "enableCompatQuickExplorer": false,
   "attachmentFolderNames": [
-    "_templates",
-    "_media",
-    "_scripts"
+    "assets"
   ]
 }

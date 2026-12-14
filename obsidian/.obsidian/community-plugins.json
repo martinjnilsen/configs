@@ -6,7 +6,6 @@
   "editing-toolbar",
   "dataview",
   "image-converter",
-  "obsidian-importer",
   "templater-obsidian",
-  "obsidian-meta-bind-plugin"
+  "obsidian-git"
 ]

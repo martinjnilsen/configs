@@ -4,7 +4,8 @@
   "theme": "system",
   "showViewHeader": true,
   "enabledCssSnippets": [
-    "accent"
+    "accent",
+    "hide-agent-files"
   ],
   "translucency": true,
   "nativeMenus": true,
