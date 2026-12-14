@@ -196,7 +196,7 @@
   "showAllPropertiesFolder": true,
   "scopePropertiesToCurrentContext": false,
   "defaultListMode": "standard",
-  "includeDescendantNotes": false,
+  "includeDescendantNotes": true,
   "defaultFolderSort": "modified-desc",
   "defaultFolderSortPropertyKey": "",
   "propertySortKey": "",
@@ -507,7 +507,11 @@
   "folderSortOverrides": {},
   "folderTreeSortOverrides": {},
   "folderChildOrder": {},
-  "folderAppearances": {},
+  "folderAppearances": {
+    "agent": {
+      "mode": "compact"
+    }
+  },
   "tagIcons": {},
   "tagColors": {},
   "tagBackgroundColors": {},
