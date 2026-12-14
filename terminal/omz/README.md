@@ -20,6 +20,17 @@ curl -o ~/.zshrc \
   https://raw.githubusercontent.com/martinjnilsen/configs/refs/heads/main/terminal/omz/punctual/.zshrc
 ```
 
+Automatic updates are turned off in this `.zshrc`. Run `omz-update-all` to update Oh My Zsh, custom plugins, themes and fzf.
+
+## Homebrew
+
+Homebrew is set to not update itself. Fetch the setting, then run `brew update && brew upgrade` when you want to:
+
+```sh
+mkdir -p ~/.homebrew && curl -o ~/.homebrew/brew.env \
+  https://raw.githubusercontent.com/martinjnilsen/configs/refs/heads/main/terminal/homebrew/brew.env
+```
+
 ## Terminal Profiles
 
 Custom terminal color profiles (`.terminal` files) can be imported into the macOS Terminal app:

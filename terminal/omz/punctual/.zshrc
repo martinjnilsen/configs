@@ -1,21 +1,12 @@
+##############
+## Template ##
+##############
 # If you come from bash you might have to change your $PATH.
 # export PATH=$HOME/bin:/usr/local/bin:$PATH
 
 # Path to your oh-my-zsh installation. Defaults to user directory.
 # export ZSH="/Users/martinjohannesnilsen/.oh-my-zsh"
 export ZSH="$HOME/.oh-my-zsh"
-
-# Set name of the theme to load --- if set to "random", it will
-# load a random theme each time oh-my-zsh is loaded, in which case,
-# to know which specific one was loaded, run: echo $RANDOM_THEME
-# See https://github.com/ohmyzsh/ohmyzsh/wiki/Themes
-ZSH_THEME="punctual"
-
-# Set list of themes to pick from when loading at random
-# Setting this variable when ZSH_THEME=random will cause zsh to load
-# a theme from this variable instead of looking in $ZSH/themes/
-# If set to an empty array, this variable will have no effect.
-# ZSH_THEME_RANDOM_CANDIDATES=( "robbyrussell" "agnoster" )
 
 # Uncomment the following line to use case-sensitive completion.
 # CASE_SENSITIVE="true"
@@ -25,7 +16,7 @@ ZSH_THEME="punctual"
 # HYPHEN_INSENSITIVE="true"
 
 # Uncomment one of the following lines to change the auto-update behavior
-# zstyle ':omz:update' mode disabled  # disable automatic updates
+zstyle ':omz:update' mode disabled  # disable automatic updates
 # zstyle ':omz:update' mode auto      # update automatically without asking
 # zstyle ':omz:update' mode reminder  # just remind me to update when it's time
 
@@ -67,60 +58,20 @@ DISABLE_AUTO_TITLE="true"
 # ZSH_CUSTOM=/path/to/new-custom-folder
 
 
-#############
-## Plugins ##
-#############
-# Which plugins would you like to load?
-# Standard plugins can be found in $ZSH/plugins/
-# Custom plugins may be added to $ZSH_CUSTOM/plugins/
-# Example format: plugins=(rails git textmate ruby lighthouse)
-# Add wisely, as too many plugins slow down shell startup.
-plugins=(
-  # bundled (already inside ~/.oh-my-zsh/plugins, nothing to clone)
-  command-not-found
-  copypath
-  copyfile
-  copybuffer
-  dirhistory
-  git
-  sudo
-  fzf
-  zoxide
-  # external (must be cloned into custom/plugins)
-  zsh-autosuggestions
-  zsh-syntax-highlighting
-)
+###########
+## Theme ##
+###########
+# Set name of the theme to load --- if set to "random", it will
+# load a random theme each time oh-my-zsh is loaded, in which case,
+# to know which specific one was loaded, run: echo $RANDOM_THEME
+# See https://github.com/ohmyzsh/ohmyzsh/wiki/Themes
+ZSH_THEME="punctual"
 
-# Plugin configs
-ZSH_HIGHLIGHT_HIGHLIGHTERS=(main brackets pattern cursor root line)
-ZSH_HIGHLIGHT_PATTERNS=('rm -rf *' 'fg=white,bold,bg=red')
-export PATH="$HOME/.local/bin:$PATH"
-export FZF_BASE=${ZSH_CUSTOM:-$HOME/.oh-my-zsh/custom}/fzf   # Where fzf was cloned
-export FZF_DEFAULT_COMMAND="find . \( -name node_modules -o -name .git -o -name .venv \) -prune -o -print" # Hide Node modules, git or Python venv files
-export FZF_DEFAULT_OPTS="--height=40% --layout=reverse" # Set height and reversed layout (selector below)
-ZOXIDE_CMD_OVERRIDE="cd" # Override default cd behavior
-DISABLE_FZF_AUTO_COMPLETION="false" # Default: autocompletion enabled
-DISABLE_FZF_KEY_BINDINGS="false"    # Default: key bindings enabled
-
-# Source changes
-source $ZSH/oh-my-zsh.sh
-
-
-####################
-## Visual Changes ##
-####################
-# Set listing colors
-export CLICOLOR=1
-export CLICOLOR_FORCE=1
-export LSCOLORS="exgxfxdacxDaDaxbadacex" # macOS color for ls command (or BSD systems)
-export LS_COLORS="di=34;40:ln=36;40:so=35;40:pi=33;40:ex=32;40:bd=1;33;40:cd=1;33;40:su=0;41:sg=0;43:tw=0;42:ow=34;40:" # Linux color for ls command (or GNU systems)
-zstyle ':completion:*:default' list-colors ${(s.:.)LS_COLORS} # Sets the color for zsh autocomplete
-
-# Suppress login banner (Mac specific)
-touch ~/.hushlogin
-
-# Disable default virtual env prompt
-export VIRTUAL_ENV_DISABLE_PROMPT=1
+# Set list of themes to pick from when loading at random
+# Setting this variable when ZSH_THEME=random will cause zsh to load
+# a theme from this variable instead of looking in $ZSH/themes/
+# If set to an empty array, this variable will have no effect.
+# ZSH_THEME_RANDOM_CANDIDATES=( "robbyrussell" "agnoster" )
 
 # Punctual prompt configurations
 PUNCTUAL_SHOW_BLANK_LINE="false"
@@ -166,10 +117,83 @@ PUNCTUAL_GIT_SYMBOL_AHEAD="↑"
 PUNCTUAL_GIT_SYMBOL_BEHIND="↓"
 PUNCTUAL_GIT_SYMBOL_DIVERGED="~"
 
+# Disable default virtual env prompt
+export VIRTUAL_ENV_DISABLE_PROMPT=1
+
+
+#############
+## Plugins ##
+#############
+# Which plugins would you like to load?
+# Standard plugins can be found in $ZSH/plugins/
+# Custom plugins may be added to $ZSH_CUSTOM/plugins/
+# Example format: plugins=(rails git textmate ruby lighthouse)
+# Add wisely, as too many plugins slow down shell startup.
+plugins=(
+  # bundled (already inside ~/.oh-my-zsh/plugins, nothing to clone)
+  command-not-found
+  copypath
+  copyfile
+  copybuffer
+  dirhistory
+  git
+  sudo
+  fzf
+  zoxide
+  # external (must be cloned into custom/plugins)
+  zsh-autosuggestions
+  zsh-syntax-highlighting
+)
+
+# Plugin configs
+ZSH_HIGHLIGHT_HIGHLIGHTERS=(main brackets pattern cursor root line)
+ZSH_HIGHLIGHT_PATTERNS=('rm -rf *' 'fg=white,bold,bg=red')
+export PATH="$HOME/.local/bin:$PATH"
+export FZF_BASE=${ZSH_CUSTOM:-$HOME/.oh-my-zsh/custom}/fzf   # Where fzf was cloned
+export FZF_DEFAULT_COMMAND="find . \( -name node_modules -o -name .git -o -name .venv \) -prune -o -print" # Hide Node modules, git or Python venv files
+export FZF_DEFAULT_OPTS="--height=40% --layout=reverse" # Set height and reversed layout (selector below)
+ZOXIDE_CMD_OVERRIDE="cd" # Override default cd behavior
+DISABLE_FZF_AUTO_COMPLETION="false" # Default: autocompletion enabled
+DISABLE_FZF_KEY_BINDINGS="false"    # Default: key bindings enabled
+
+# Source changes
+source $ZSH/oh-my-zsh.sh
+
+
+############
+## Colors ##
+############
+# Set listing colors
+export CLICOLOR=1
+export CLICOLOR_FORCE=1
+export LSCOLORS="exgxfxdacxDaDaxbadacex" # macOS color for ls command (or BSD systems)
+export LS_COLORS="di=34;40:ln=36;40:so=35;40:pi=33;40:ex=32;40:bd=1;33;40:cd=1;33;40:su=0;41:sg=0;43:tw=0;42:ow=34;40:" # Linux color for ls command (or GNU systems)
+zstyle ':completion:*:default' list-colors ${(s.:.)LS_COLORS} # Sets the color for zsh autocomplete
+
+
+###############
+## Functions ##
+###############
+
+# Automatic updates are off (see above). Run this to update Oh My Zsh, custom plugins, themes and fzf:
+omz-update-all() {
+  local dir custom="${ZSH_CUSTOM:-$ZSH/custom}"
+  for dir in $custom/{plugins/*,themes/*,fzf}(N/); do
+    [[ -d $dir/.git ]] || continue
+    echo "Updating ${dir:t}"
+    git -C $dir pull --ff-only
+  done
+  [[ -x $custom/fzf/install ]] && $custom/fzf/install --bin
+  omz update # Last, as it restarts the shell if anything changed
+}
+
 
 #############
 ## Configs ##
 #############
+
+# Suppress login banner
+touch ~/.hushlogin
 
 # Homebrew
 # export PATH=/opt/homebrew/bin:$PATH
