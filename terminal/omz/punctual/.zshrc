@@ -194,10 +194,3 @@ omz-update-all() {
 
 # Suppress login banner
 touch ~/.hushlogin
-
-# Homebrew
-# export PATH=/opt/homebrew/bin:$PATH
-# export PATH=/opt/homebrew/sbin:$PATH
-
-# Tailscale:
-# alias tailscale="/Applications/Tailscale.app/Contents/MacOS/Tailscale"
