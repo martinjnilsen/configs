@@ -7,5 +7,6 @@
   "dataview",
   "templater-obsidian",
   "obsidian-git",
-  "bases-charts"
+  "bases-charts",
+  "obsidian-front-matter-title-plugin"
 ]
