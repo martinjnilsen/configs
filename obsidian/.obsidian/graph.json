@@ -6,7 +6,43 @@
   "hideUnresolved": false,
   "showOrphans": true,
   "collapse-color-groups": true,
-  "colorGroups": [],
+  "colorGroups": [
+    {
+      "query": "path:projects/",
+      "color": {
+        "a": 1,
+        "rgb": 5017087
+      }
+    },
+    {
+      "query": "path:areas/",
+      "color": {
+        "a": 1,
+        "rgb": 4176250
+      }
+    },
+    {
+      "query": "path:resources/",
+      "color": {
+        "a": 1,
+        "rgb": 14721850
+      }
+    },
+    {
+      "query": "path:archive/",
+      "color": {
+        "a": 1,
+        "rgb": 9080728
+      }
+    },
+    {
+      "query": "path:inbox/",
+      "color": {
+        "a": 1,
+        "rgb": 14704734
+      }
+    }
+  ],
   "collapse-display": true,
   "showArrow": false,
   "textFadeMultiplier": 0,
